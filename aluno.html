@@ -1,240 +1,301 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>VozSegura</title>
+    <meta name="theme-color" content="#0A2E6E">
+    <title>VozSegura | Área do Aluno</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="aluno.css">
 </head>
+
 <body>
-    <div class="layout">
-        <aside class="sidebar">
-            <div class="logo-sidebar">
-                <div class="icone-logo">🛡</div>
-                <h1><span>Voz</span>Segura</h1>
-                <p>Um espaço seguro para<br>
-                    comunicar situações de<br>
-                    violência no ambiente escolar.
-                </p>
+<div class="layout">
+
+    <aside class="sidebar">
+        <div class="logo-sidebar">
+            <div class="marca-sidebar">
+                <img src="assets/branding/logo-vozsegura.png" alt="Logo VozSegura">
+                <strong>VozSegura</strong>
+            </div>
+            <p>Uma escola mais segura começa com a sua voz.</p>
+        </div>
+
+        <nav class="menu-principal">
+            <a href="#" class="item-menu ativo" id="linkDenuncia">
+                <span class="menu-icone" aria-hidden="true">
+                    <svg viewBox="0 0 24 24">
+                        <path d="m3 10 9-7 9 7"></path>
+                        <path d="M5 9v12h14V9"></path>
+                        <path d="M9 21v-7h6v7"></path>
+                    </svg>
+                </span>
+                <span>Início</span>
+            </a>
+
+            <a href="#" class="item-menu" id="linkAcompanhamento">
+                <span class="menu-icone" aria-hidden="true">
+                    <svg viewBox="0 0 24 24">
+                        <circle cx="11" cy="11" r="7"></circle>
+                        <path d="m20 20-4-4"></path>
+                    </svg>
+                </span>
+                <span>Acompanhar Caso</span>
+            </a>
+        </nav>
+
+        <div class="sidebar-inferior">
+            <a href="#" class="item-menu sair" id="linkSair">
+                <span class="menu-icone" aria-hidden="true">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M10 17l5-5-5-5"></path>
+                        <path d="M15 12H3"></path>
+                        <path d="M12 3h6a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-6"></path>
+                    </svg>
+                </span>
+                <span>Sair</span>
+            </a>
+        </div>
+    </aside>
+
+    <main class="conteudo">
+
+        <header class="barra-superior">
+            <div class="identificacao-escola">
+                <span class="escola-icone" aria-hidden="true">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M3 21h18"></path>
+                        <path d="M5 21V7l7-4 7 4v14"></path>
+                        <path d="M9 21v-5h6v5"></path>
+                        <path d="M9 9h.01M15 9h.01M9 12h.01M15 12h.01"></path>
+                    </svg>
+                </span>
+                <div>
+                    <small>INSTITUIÇÃO DE ENSINO</small>
+                    <strong id="instituicaoNome">Sua instituição</strong>
+                </div>
             </div>
 
-            <nav>
-                <a href="#" class="ativo" id="linkDenuncia">
-                    <span>📝</span>
-                    Fazer Denúncia
-                </a>
-                <a href="#" id="linkAcompanhamento">
-                    <span>🔍</span>
-                    Acompanhar <br>Minha Denúncia
-                </a>
-                <a href="#">
-                    <span>ⓘ</span>
-                    Informações
-                </a>
-                <a href="#">
-                    <span>?</span>
-                    Sobre o Sistema
-                </a>
-            </nav>
+            <div class="acoes-superiores">
 
-            <div class="aviso-sidebar">
-                <strong>🛡 Sua identidade<br>é protegida.</strong>
-                <span>Sigilo garantido.</span>
-            </div>
+                <div class="area-notificacoes">
+                    <button type="button"
+                            class="botao-notificacoes"
+                            id="btnNotificacoes"
+                            aria-label="Abrir notificações"
+                            aria-expanded="false">
 
-            <div class="aviso-sidebar">
-                <strong>👥 Juntos por uma <br>escola segura e <br>acolhedora</strong>
-                <span>Respeito é atitude.<br>Empatia é transformação.</span>
-            </div>
-        </aside>
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"></path>
+                            <path d="M10 21h4"></path>
+                        </svg>
 
-        <main class="conteudo">
-            <section class="tela-denuncia" id="telaDenuncia">
-                <header class="cabecalho">
-                    <div>
-                        <h1><span>Voz</span><strong>Segura</strong></h1>
-                        <p>Sua voz pode transformar</p>
-                        <p>Denuncie. Não se cale.</p>
-                    </div>
-                    <div class="seguranca">
-                        <span>🛡</span>
-                        <div>
-                            <strong>Ambiente seguro</strong>
-                            <strong>e sigiloso.</strong>
-                        </div>
-                    </div>
-                </header>
-                
-                <section class="formulario-container">
-                    <div class="titulo-formulario">
-                        <div class="icone-titulo">
-                            🛡
-                        </div>
-                        <div>
-                            <h2>FAÇA SUA DENÚNCIA</h2>
-                            <p>Ajude a construir um ambiente escolar mais seguro para todos</p>
-                        </div>
-                    </div>
-                    
-                    <div class="tipos-denuncia">
-                        <div class="opcao-denuncia selecionada">
-                            <div class="radio">●</div>
-                            <div class="icone-opcao">🎭</div>
-                            <div>
-                                <h3>Denúncia Anônima</h3>
-                                <p>Sua identidade não será revelada.</p>
-                            </div>
-                        </div>
-
-                        <div class="opcao-denuncia">
-                            <div class="radio vazio"></div>
-                            <div class="icone-opcao">♙</div>
-                            <div>
-                                <h3>Denúncia Identificada</h3>
-                                <p>Seus dados estarão disponíveis para a gestão escolar.</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <form id="formOcorrencia">
-                        <div class="campo">
-                            <label>1. INSTITUIÇÃO DE ENSINO</label>
-                            <select id="instituicao">
-                                <option value="">Selecione a instituição</option>
-                                <option value="escola">Escola</option>
-                                <option value="outra">Outra instituição</option>
-                            </select>
-                       </div>
-                       
-                       <div class="campo">
-                        <label>2.TIPO DE OCORRÊNCIA</label>
-                        
-                        <div class="tipos-ocorrencia">
-                            <div class="tipo">
-                                <span>👥</span>
-                                <strong>Bullying</strong>
-                            </div>
-                            <div class="tipo">
-                                <span>✊</span>
-                                <strong>Violência<br>Física</strong>
-                            </div>
-                            <div class="tipo">
-                                <span>◉</span>
-                                <strong>Violência<br>Psicológica</strong>
-                            </div>
-                            <div class="tipo">
-                                <span>⚠</span>
-                                <strong>Ameaça</strong>
-                            </div>
-                            <div class="tipo">
-                                <span>•••</span>
-                                <strong>Outros</strong>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="campo">
-                        <label for="descricao">
-                            DESCREVA O QUE ACONTECEU
-                        </label>
-                        <p class="descricao-campo">
-                            Conte os detalhes da situação de forma mais clara possível
-                        </p>
-                        <textarea id="descricao"
-                        required
-                        maxlength="1000"
-                        placeholder="Conte com detalhes o que aconteceu..."></textarea>
-                        <div class="contador">0/1000
-                        </div>
-                    </div>
-                    
-                    <button type="submit" class="botao-enviar">
-                        ENVIAR DENÚNCIA
+                        <span id="contadorNotificacoes" class="contador-notificacoes" hidden>0</span>
                     </button>
 
-                    <div id="mensagem" class="mensagem">
+                    <div class="painel-notificacoes" id="painelNotificacoes" hidden>
+                        <div class="cabecalho-notificacoes">
+                            <strong>Notificações</strong>
+                            <button type="button" id="marcarTodasLidas">Marcar todas como lidas</button>
+                        </div>
+
+                        <div id="listaNotificacoes" class="lista-notificacoes">
+                            <p class="notificacoes-vazias">Carregando notificações...</p>
+                        </div>
                     </div>
-                    <p class="termo">
-                        🔒 &nbsp; Ao enviar, você concorda que as informações fornecidas serão 
-                        utilizadas exclusivamente para garantir um ambiente escolar mais seguro.
-                    </p>
-                </form>
-            </section>
+                </div>
+
+                <div class="perfil-aluno">
+                    <div class="avatar-aluno" aria-hidden="true">
+                        <svg viewBox="0 0 24 24">
+                            <circle cx="12" cy="8" r="4"></circle>
+                            <path d="M4 21a8 8 0 0 1 16 0"></path>
+                        </svg>
+                    </div>
+
+                    <div class="dados-aluno">
+                        <strong id="alunoNome">Aluno</strong>
+                        <small>Matrícula: <span id="alunoMatricula">—</span></small>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <section class="tela-denuncia" id="telaDenuncia">
+
+            <div class="boas-vindas">
+                <div>
+                    <h1>Olá, <span id="nomeBoasVindas">estudante</span>!</h1>
+                    <p>Este é seu espaço para registrar uma ocorrência e buscar apoio.</p>
+                </div>
+            </div>
+
+            <div class="conteudo-inicial">
+
+                <section class="formulario-container">
+
+                    <div class="titulo-formulario">
+                        <div class="icone-titulo" aria-hidden="true">
+                            <svg viewBox="0 0 24 24">
+                                <path d="M12 20h9"></path>
+                                <path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L8 18l-4 1 1-4Z"></path>
+                            </svg>
+                        </div>
+
+                        <div>
+                            <h2>Registrar uma ocorrência</h2>
+                            <p>Conte o que aconteceu. Sua ocorrência será encaminhada para análise da gestão escolar.</p>
+                        </div>
+                    </div>
+
+                    <form id="formOcorrencia" enctype="multipart/form-data">
+
+                        <div class="campo">
+                            <label>TIPO DE OCORRÊNCIA</label>
+
+                            <div class="tipos-ocorrencia">
+
+                                <button type="button" class="tipo" data-categoria="Bullying" aria-pressed="false">
+                                    <strong>Bullying</strong>
+                                </button>
+
+                                <button type="button" class="tipo" data-categoria="Violência Física" aria-pressed="false">
+                                    <strong>Violência Física</strong>
+                                </button>
+
+                                <button type="button" class="tipo" data-categoria="Violência Psicológica" aria-pressed="false">
+                                    <strong>Violência Psicológica</strong>
+                                </button>
+
+                                <button type="button" class="tipo" data-categoria="Ameaça" aria-pressed="false">
+                                    <strong>Ameaça</strong>
+                                </button>
+
+                                <button type="button" class="tipo" data-categoria="Outros" aria-pressed="false">
+                                    <strong>Outros</strong>
+                                </button>
+
+                            </div>
+
+                            <input type="hidden" id="categoria" name="categoria">
+                        </div>
+
+                        <div class="campo">
+                            <label for="descricao">DESCREVA O QUE ACONTECEU</label>
+
+                            <textarea
+                                id="descricao"
+                                name="descricao"
+                                maxlength="1000"
+                                required
+                                placeholder="Escreva aqui o que aconteceu..."
+                            ></textarea>
+
+                            <div class="contador" id="contador">0/1000</div>
+                        </div>
+
+                        <div class="campo campo-anexos">
+                            <label for="evidencias">ANEXAR ARQUIVOS (OPCIONAL)</label>
+
+                            <label class="area-anexos" for="evidencias">
+                                <span class="anexo-icone">＋</span>
+                                <strong>Adicionar arquivos</strong>
+                                <span>Fotos, vídeos, áudios ou PDFs</span>
+                                <small>Até 5 arquivos, com limite de 25 MB por arquivo.</small>
+                            </label>
+
+                            <input
+                                type="file"
+                                id="evidencias"
+                                name="evidencias"
+                                accept=".jpg,.jpeg,.png,.webp,.pdf,.mp4,.webm,.mov,.mp3,.wav,.m4a,.ogg"
+                                multiple
+                            >
+
+                            <div id="listaEvidencias" class="lista-evidencias"></div>
+                        </div>
+
+                        <button type="submit" class="botao-enviar">
+                            Enviar ocorrência
+                        </button>
+
+                        <div id="mensagem" class="mensagem" role="status" aria-live="polite"></div>
+
+                        <p class="termo">
+                            As informações fornecidas serão utilizadas para o tratamento da ocorrência, respeitando as regras de acesso e proteção de dados do sistema.
+                        </p>
+
+                    </form>
+                </section>
+            </div>
         </section>
-        
+
         <section class="tela-acompanhamento" id="telaAcompanhamento">
 
             <div class="acompanhamento-container">
-                
+
                 <div class="titulo-acompanhamento">
-                    <div class="icone-titulo">🔍</div>
+                    <div class="icone-titulo" aria-hidden="true">
+                        <svg viewBox="0 0 24 24">
+                            <circle cx="11" cy="11" r="7"></circle>
+                            <path d="m20 20-4-4"></path>
+                        </svg>
+                    </div>
+
                     <div>
-                        <h2>ACOMPANHAR MINHA DENÚNCIA</h2>
-                        <p>Acompanhe o andamento da sua denúncia.</p>
+                        <h2>Acompanhar ocorrência</h2>
+                        <p>Consulte o andamento utilizando o protocolo recebido no registro.</p>
                     </div>
                 </div>
-            
-            <form id="formAcompanhamento">
-                <div class="campo">
-                    <label for="protocolo">
-                        DIGITE SEU PROTOCOLO
-                    </label>
-                    <input
-                    type="text"
-                    id="protocolo"
-                    placeholder="Digite o número do protocolo"
-                    required
-                    >
-                </div>
-                
-                <button class="botao-consultar" type="submit">
-                    🔍 &nbsp; CONSULTAR
-                </button>
-            </form>
 
-            <div id="resultadoAcompanhamento" class="resultado-acompanhamento">
-                <div class="numero-denuncia">
-                    Denúncia número
-                    <span id="numeroProtocolo"></span>
-                </div>
-                <div class="andamento">
-                    <div class="etapa concluida">
-                        <div class="etapa-icone">
-                            ✓
-                        </div>
-                        <span>Denúncia enviada</span>
+                <form id="formAcompanhamento">
+                    <div class="campo">
+                        <label for="protocolo">NÚMERO DO PROTOCOLO</label>
+                        <input
+                            type="text"
+                            id="protocolo"
+                            placeholder="Ex.: VS-2026-000001"
+                            required
+                        >
                     </div>
 
-                    <div class="etapa atual">
-                        <div class="etapa-icone">
-                            ◷
-                        </div>
+                    <button type="submit" class="botao-consultar">
+                        Consultar ocorrência
+                    </button>
+                </form>
 
-                        <span id="statusDenuncia">
-                            Processando
-                        </span>
+                <div id="resultadoAcompanhamento"
+                     class="resultado-acompanhamento"
+                     aria-live="polite">
+
+                    <div class="numero-denuncia">
+                        Ocorrência
+                        <strong id="numeroProtocolo"></strong>
                     </div>
-                    <div class="etapa">
-                        <div class="etapa-icone">
-                            ◇
-                        </div>
-                        <span>
-                            Em análise
-                        </span>
+
+                    <div class="status-ocorrencia">
+                        <span>Status atual</span>
+                        <strong id="statusDenuncia">—</strong>
                     </div>
-                    <div class="etapa">
-                        <div class="etapa-icone">
-                            ✓
-                        </div>
-                        <span>
-                            Concluído
-                        </span>
-                    </div>
+
+                    <p class="orientacao-acompanhamento">
+                        O status apresentado corresponde à última atualização registrada pela gestão escolar.
+                    </p>
                 </div>
             </div>
-        </div>
-    </section>
-</main>
+        </section>
+
+        <footer class="rodape">
+            <span>VozSegura</span>
+            <span>Por uma educação mais segura e acolhedora.</span>
+        </footer>
+
+    </main>
 </div>
 
 <script src="aluno.js"></script>

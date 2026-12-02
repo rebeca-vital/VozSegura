@@ -25,3 +25,13 @@ npm-debug.log*
 .DS_Store
 Thumbs.db
 desktop.ini
+
+uploads_privados/
+
+# Relatorios internos de diagnostico
+diagnostico_vozsegura.txt
+levantamento_monitoramento.txt
+
+# Relatorios internos de diagnostico
+diagnostico_vozsegura.txt
+levantamento_monitoramento.txt
